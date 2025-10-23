@@ -1,0 +1,14 @@
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\bin\Debug\net8.0\CustomSubstring.exe
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\bin\Debug\net8.0\CustomSubstring.deps.json
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\bin\Debug\net8.0\CustomSubstring.runtimeconfig.json
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\bin\Debug\net8.0\CustomSubstring.dll
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\bin\Debug\net8.0\CustomSubstring.pdb
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\CustomSubstring.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\CustomSubstring.AssemblyInfoInputs.cache
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\CustomSubstring.AssemblyInfo.cs
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\CustomSubstring.csproj.CoreCompileInputs.cache
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\CustomSubstring.dll
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\refint\CustomSubstring.dll
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\CustomSubstring.pdb
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\CustomSubstring.genruntimeconfig.cache
+C:\Users\Balqeyis\Desktop\CustomSubstring\CustomSubstring\obj\Debug\net8.0\ref\CustomSubstring.dll

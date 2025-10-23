@@ -1,0 +1,14 @@
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\bin\Debug\net8.0\CustomContains.exe
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\bin\Debug\net8.0\CustomContains.deps.json
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\bin\Debug\net8.0\CustomContains.runtimeconfig.json
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\bin\Debug\net8.0\CustomContains.dll
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\bin\Debug\net8.0\CustomContains.pdb
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\CustomContains.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\CustomContains.AssemblyInfoInputs.cache
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\CustomContains.AssemblyInfo.cs
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\CustomContains.csproj.CoreCompileInputs.cache
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\CustomContains.dll
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\refint\CustomContains.dll
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\CustomContains.pdb
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\CustomContains.genruntimeconfig.cache
+C:\Users\Balqeyis\Desktop\CustomContains\CustomContains\obj\Debug\net8.0\ref\CustomContains.dll
